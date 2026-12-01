@@ -1,0 +1,235 @@
+
+/* THE DIGITAL ATELIER
+   Home Page Styles
+*/
+
+/* 1. Global Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #0b0b0b;
+    --charcoal: #1c1c1c;
+    --gold: #c6a76b;
+    --ivory: #f5f0e8;
+    --muted: #a8a29a;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--ivory);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+}
+
+/* 2. Header and Navigation */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid rgba(198, 167, 107, 0.2);
+}
+
+.logo {
+    color: var(--gold);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    gap: 35px;
+}
+
+.main-nav a {
+    color: var(--ivory);
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--gold);
+}
+
+/* 3. Hero Banner */
+
+.hero {
+    min-height: 80vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 80px 8%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 1rem;
+    max-width: 400px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 28px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--gold);
+    color: var(--black);
+}
+
+/* 4. Canvas Artwork */
+
+.hero-art {
+    position: relative;
+    min-height: 400px;
+    background: linear-gradient(135deg, #24211c, #0b0b0b);
+    border: 1px solid rgba(198, 167, 107, 0.25);
+    overflow: hidden;
+}
+
+#hero-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+}
+
+.hero-art-label {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    color: var(--gold);
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+}
+
+/* 5. Editorial Section */
+
+.editorial {
+    padding: 100px 8%;
+    text-align: center;
+    background-color: var(--charcoal);
+}
+
+.editorial h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.editorial-description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: var(--muted);
+}
+
+.text-link {
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* 6. Footer */
+
+.site-footer {
+    padding: 25px 8%;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.75rem;
+    border-top: 1px solid rgba(198, 167, 107, 0.2);
+}
+
+/* 7. Responsive Design */
+
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-nav {
+        gap: 20px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 60px 6%;
+    }
+
+    .hero-art {
+        min-height: 300px;
+    }
+
+    #hero-canvas {
+        min-height: 300px;
+    }
+
+    .editorial {
+        padding: 70px 6%;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .main-nav a {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+}
